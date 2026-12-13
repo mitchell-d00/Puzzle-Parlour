@@ -2,6 +2,8 @@
 
 # Puzzle Parlour
 
+**[Play in your browser](https://mitchell-d00.github.io/Puzzle-Parlour/)**
+
 A puzzle lounge in a single HTML file. Walk up to any of ten tables and
 play: a Rubik-style colour cube (2×2 and 3×3), slide puzzles, jigsaws cut from
 your own photos, Lights Out, Tower of Hanoi, Flood, Ball Sort, Maze Runner,
@@ -25,10 +27,6 @@ drag, pinch and twist.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The parlour will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 Your stars, stats and settings are saved in the browser. Photos you use for
 jigsaws and slide puzzles never leave your device.
